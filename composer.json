@@ -1,9 +1,9 @@
 {
     "name": "b13/poster-image",
     "description": "Poster Image - Sometimes you just need a poster image (for videos) ... in TYPO3",
-    "homepage": "https://b13.com/typo3-extensions?utm_source=packagist&utm_medium=referral&utm_campaign=poster-image",
+    "homepage": "https://b13.com/typo3-extensions/video?utm_source=packagist&utm_medium=referral&utm_campaign=poster-image#poster-image",
     "support": {
-        "docs": "https://github.com/b13/poster-image#readme",
+        "docs": "https://b13.com/typo3-extensions/video?utm_source=packagist&utm_medium=referral&utm_campaign=poster-image#poster-image",
         "source": "https://github.com/b13/poster-image",
         "issues": "https://github.com/b13/poster-image/issues"
     },
